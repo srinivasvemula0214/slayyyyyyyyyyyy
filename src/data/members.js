@@ -1,0 +1,163 @@
+// 🎓 The 13 BTech Friends — Batch 2022-26 CSE-C
+
+export const MEMBERS = [
+  { id: '1',  name: 'Srinivas',    email: 'srinivasvemula505@gmail.com',    isAdmin: true  },
+  { id: '2',  name: 'Bhuvana',     email: '22bk1a05g6@stpetershyd.com',     isAdmin: false },
+  { id: '3',  name: 'Aneesh',      email: '22bk1a05d8@stpetershyd.com',     isAdmin: false },
+  { id: '4',  name: 'Tushar',      email: '22bk1a05g9@stpetershyd.com',     isAdmin: false },
+  { id: '5',  name: 'Sandeepika',  email: '22bk1a05d9@stpetershyd.com',     isAdmin: false },
+  { id: '6',  name: 'Vishal',      email: '22bk1a05f4@stpetershyd.com',     isAdmin: false },
+  { id: '7',  name: 'Sreyas',      email: '22bk1a05h5@stpetershyd.com',     isAdmin: false },
+  { id: '8',  name: 'Vikas',       email: '22bk1a05j5@stpetershyd.com',     isAdmin: false },
+  { id: '9',  name: 'Vignan',      email: '22bk1a05g8@stpetershyd.com',     isAdmin: false },
+  { id: '10', name: 'Sai Pranith', email: '22bk1a05h1@stpetershyd.com',     isAdmin: false },
+  { id: '11', name: 'Jones',       email: '22bk1a05c9@stpetershyd.com',     isAdmin: false },
+  { id: '12', name: 'Shashank',    email: '22bk1a05e1@stpetershyd.com',     isAdmin: false },
+  { id: '13', name: 'Amar',        email: '22bk1a05e0@stpetershyd.com',     isAdmin: false },
+];
+
+// Initial friend messages — edit these with your real personal messages!
+export const FRIEND_MESSAGES = [
+  {
+    memberId: '1',
+    name: 'Srinivas',
+    emoji: '🌟',
+    color: 'from-purple-500 to-pink-500',
+    message: "The backbone of our group! Your laughter, energy, and heart made every day unforgettable. 💜",
+  },
+  {
+    memberId: '2',
+    name: 'Bhuvana',
+    emoji: '🌸',
+    color: 'from-pink-500 to-rose-500',
+    message: "Always there with the warmest smile and the kindest heart. You made every moment brighter. 🌸",
+  },
+  {
+    memberId: '3',
+    name: 'Aneesh',
+    emoji: '🎸',
+    color: 'from-rose-500 to-orange-500',
+    message: "The one with the best energy in any room. Every hangout was better because you were there. 🎶",
+  },
+  {
+    memberId: '4',
+    name: 'Tushar',
+    emoji: '☕',
+    color: 'from-orange-400 to-yellow-500',
+    message: "The midnight chai gang wouldn't be the same without you. Thank you for always showing up. ☕",
+  },
+  {
+    memberId: '5',
+    name: 'Sandeepika',
+    emoji: '🧠',
+    color: 'from-yellow-400 to-green-500',
+    message: "The one who somehow understood every assignment AND still found time to make us laugh. Genius. 📚",
+  },
+  {
+    memberId: '6',
+    name: 'Vishal',
+    emoji: '🏆',
+    color: 'from-green-400 to-teal-500',
+    message: "The one who never gave up, on deadlines or on us. We're all better for knowing you. 💪",
+  },
+  {
+    memberId: '7',
+    name: 'Sreyas',
+    emoji: '🎭',
+    color: 'from-teal-400 to-cyan-500',
+    message: "Drama, laughter, and endless stories — you brought the color to our college canvas. 🎨",
+  },
+  {
+    memberId: '8',
+    name: 'Vikas',
+    emoji: '🔥',
+    color: 'from-cyan-400 to-blue-500',
+    message: "Pure fire energy every single day. The hype person this group desperately needed. 🔥",
+  },
+  {
+    memberId: '9',
+    name: 'Vignan',
+    emoji: '🌙',
+    color: 'from-blue-500 to-indigo-500',
+    message: "The 3am person. The one you call when nothing makes sense. You always made it make sense. 🌙",
+  },
+  {
+    memberId: '10',
+    name: 'Sai Pranith',
+    emoji: '🦋',
+    color: 'from-indigo-500 to-purple-500',
+    message: "Quiet strength, big heart. You showed us that being kind is the coolest thing you can be. 🦋",
+  },
+  {
+    memberId: '11',
+    name: 'Jones',
+    emoji: '🎯',
+    color: 'from-purple-500 to-fuchsia-500',
+    message: "Goals. Literal goals. Every time you set your mind to something, you nailed it. Proud of you. 🎯",
+  },
+  {
+    memberId: '12',
+    name: 'Shashank',
+    emoji: '🌊',
+    color: 'from-fuchsia-500 to-pink-500',
+    message: "The calm wave in our stormy sea. You reminded us to breathe, slow down, and enjoy the moment. 🌊",
+  },
+  {
+    memberId: '13',
+    name: 'Amar',
+    emoji: '✨',
+    color: 'from-pink-400 to-purple-500',
+    message: "The one who made ordinary days feel extraordinary. This gang wouldn't be a gang without you. ✨",
+  },
+];
+
+// Timeline data
+export const TIMELINE_DATA = [
+  {
+    year: 1,
+    label: 'First Year',
+    period: '2022 – 2023',
+    emoji: '🌱',
+    title: 'The Beginning',
+    description: 'Strangers becoming friends. The awkward introductions, the first classes, the hostel chaos, and the slow realization that this would be the best time of our lives.',
+    caption: '"We didn\'t know it yet, but we were already becoming family."',
+    color: 'from-green-400 to-teal-500',
+    photos: [],
+  },
+  {
+    year: 2,
+    label: 'Second Year',
+    period: '2023 – 2024',
+    emoji: '🎉',
+    title: 'Fun & Sweet Chaos',
+    description: 'The year everything clicked. Late night study sessions that turned into midnight snack runs. Bunked classes. Inside jokes that still make no sense to outsiders.',
+    caption: '"The chaos was the point."',
+    color: 'from-yellow-400 to-orange-500',
+    photos: [],
+  },
+  {
+    year: 3,
+    label: 'Third Year',
+    period: '2024 – 2025',
+    emoji: '🏔️',
+    title: 'Trips, Fests & Madness',
+    description: 'The trips we survived. The fests we conquered. The all-nighters before presentations that somehow still went amazingly. The year we truly lived.',
+    caption: '"We went everywhere together and still couldn\'t get enough."',
+    color: 'from-purple-400 to-pink-500',
+    photos: [],
+  },
+  {
+    year: 4,
+    label: 'Final Year',
+    period: '2025 – 2026',
+    emoji: '🎓',
+    title: 'Farewell & Forever',
+    description: 'The goodbyes we weren\'t ready for. The last chai sessions. The final group photos. The hugs that lasted a little too long. The promises to never lose touch.',
+    caption: '"It wasn\'t an ending. It was a beginning in disguise."',
+    color: 'from-rose-400 to-red-500',
+    photos: [
+      '/media/photos/year4/WhatsApp Image 2026-03-16 at 4.13.48 AM.jpeg',
+      // Add more year 4 photo paths here as you add files
+    ],
+  },
+];
