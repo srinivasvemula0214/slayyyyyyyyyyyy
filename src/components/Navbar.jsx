@@ -192,22 +192,35 @@ export default function Navbar() {
 
             {/* Links */}
             <div className="flex items-center gap-1">
-              {NAV_LINKS.map(({ to, icon: Icon, label }) => (
-                <NavLink
-                  key={to}
-                  to={to}
-                  className={({ isActive }) =>
-                    `flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
-                      isActive 
-                        ? 'text-white bg-white/10 shadow-lg' 
-                        : 'text-white/50 hover:text-white hover:bg-white/5'
-                    }`
-                  }
-                >
-                  <Icon size={15} />
-                  {label}
-                </NavLink>
-              ))}
+              {NAV_LINKS.map(({ to, icon: Icon, label, external }) => 
+                external ? (
+                  <a
+                    key={to}
+                    href={to}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium text-white/50 hover:text-white hover:bg-white/5 transition-all duration-200"
+                  >
+                    <Icon size={15} />
+                    {label}
+                  </a>
+                ) : (
+                  <NavLink
+                    key={to}
+                    to={to}
+                    className={({ isActive }) =>
+                      `flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
+                        isActive 
+                          ? 'text-white bg-white/10 shadow-lg' 
+                          : 'text-white/50 hover:text-white hover:bg-white/5'
+                      }`
+                    }
+                  >
+                    <Icon size={15} />
+                    {label}
+                  </NavLink>
+                )
+              )}
             </div>
 
             {/* Right side */}
@@ -276,23 +289,37 @@ export default function Navbar() {
               className="glass-dark border-b border-white/5 overflow-hidden"
             >
               <div className="px-5 py-4 space-y-1">
-                {NAV_LINKS.map(({ to, icon: Icon, label }) => (
-                  <NavLink
-                    key={to}
-                    to={to}
-                    onClick={() => setMenuOpen(false)}
-                    className={({ isActive }) =>
-                      `flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all ${
-                        isActive 
-                          ? 'text-white bg-white/10' 
-                          : 'text-white/50 hover:text-white hover:bg-white/5'
-                      }`
-                    }
-                  >
-                    <Icon size={16} />
-                    {label}
-                  </NavLink>
-                ))}
+                {NAV_LINKS.map(({ to, icon: Icon, label, external }) => 
+                  external ? (
+                    <a
+                      key={to}
+                      href={to}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => setMenuOpen(false)}
+                      className="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium text-white/50 hover:text-white hover:bg-white/5 transition-all"
+                    >
+                      <Icon size={16} />
+                      {label}
+                    </a>
+                  ) : (
+                    <NavLink
+                      key={to}
+                      to={to}
+                      onClick={() => setMenuOpen(false)}
+                      className={({ isActive }) =>
+                        `flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all ${
+                          isActive 
+                            ? 'text-white bg-white/10' 
+                            : 'text-white/50 hover:text-white hover:bg-white/5'
+                        }`
+                      }
+                    >
+                      <Icon size={16} />
+                      {label}
+                    </NavLink>
+                  )
+                )}
 
                 {isAdmin && (
                   <NavLink

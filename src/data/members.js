@@ -2,18 +2,18 @@
 
 export const MEMBERS = [
   { id: '1',  name: 'Srinivas',    email: 'srinivasvemula505@gmail.com',    isAdmin: true  },
-  { id: '2',  name: 'Bhuvana',     email: '22bk1a05g6@stpetershyd.com',     isAdmin: false },
-  { id: '3',  name: 'Aneesh',      email: '22bk1a05d8@stpetershyd.com',     isAdmin: false },
-  { id: '4',  name: 'Tushar',      email: '22bk1a05g9@stpetershyd.com',     isAdmin: false },
+  { id: '2',  name: 'Bhuvana',     email: 'bhuvanakruthi069@gmail.com',     isAdmin: false },
+  { id: '3',  name: 'Aneesh',      email: 'aneeshpasham@gmail.com',     isAdmin: false },
+  { id: '4',  name: 'Tushar',      email: 'tusharagarwal1010@gmail.com',     isAdmin: false },
   { id: '5',  name: 'Sandeepika',  email: '22bk1a05d9@stpetershyd.com',     isAdmin: false },
-  { id: '6',  name: 'Vishal',      email: '22bk1a05f4@stpetershyd.com',     isAdmin: false },
-  { id: '7',  name: 'Sreyas',      email: '22bk1a05h5@stpetershyd.com',     isAdmin: false },
-  { id: '8',  name: 'Vikas',       email: '22bk1a05j5@stpetershyd.com',     isAdmin: false },
+  { id: '6',  name: 'Vishal',      email: 'samba.vishal7@gmail.com',     isAdmin: false },
+  { id: '7',  name: 'Sreyas',      email: 'sreyasshanmukha@gmail.com',     isAdmin: false },
+  { id: '8',  name: 'Vikas',       email: 'mudyadapuvikas22@gmail.com',     isAdmin: false },
   { id: '9',  name: 'Vignan',      email: '22bk1a05g8@stpetershyd.com',     isAdmin: false },
-  { id: '10', name: 'Sai Pranith', email: '22bk1a05h1@stpetershyd.com',     isAdmin: false },
-  { id: '11', name: 'Jones',       email: '22bk1a05c9@stpetershyd.com',     isAdmin: false },
-  { id: '12', name: 'Shashank',    email: '22bk1a05e1@stpetershyd.com',     isAdmin: false },
-  { id: '13', name: 'Amar',        email: '22bk1a05e0@stpetershyd.com',     isAdmin: false },
+  { id: '10', name: 'Sai Pranith', email: 'saipranithreddy5@gmail.com',     isAdmin: false },
+  { id: '11', name: 'Jones',       email: 'jonesalfred258@gmail.com',     isAdmin: false },
+  { id: '12', name: 'Shashank',    email: 'pavulurisaishashank@gmail.com',     isAdmin: false },
+  { id: '13', name: 'Amar',        email: 'patlollaamar3@gmail.com',     isAdmin: false },
 ];
 
 // Initial friend messages — edit these with your real personal messages!
