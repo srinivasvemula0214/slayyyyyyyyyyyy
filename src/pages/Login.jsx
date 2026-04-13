@@ -103,7 +103,7 @@ export default function Login() {
             style={{ background: 'linear-gradient(90deg, transparent, rgba(190,75,240,0.6), transparent)' }} />
 
           <p className="text-white/60 text-sm font-inter mb-6">
-            Sign in with your college Google account to enter 🎓
+            Sign in with your personal Google account to enter..
           </p>
 
           {/* Google Sign-In Button */}
